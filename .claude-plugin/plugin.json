@@ -1,0 +1,9 @@
+{
+  "name": "ICP-scorer",
+  "version": "0.1.0",
+  "description": "ICP-driven lead scoring for SLG (SQL) and PLG (PQL) motions. Define or lookalike-build a versioned ICP rubric, then enrich and score a lead list into a stack-ranked, fully-explainable output with a distribution chart, CSV, and a bounded self-improving calibration loop. Optional CRM ingest.",
+  "author": {
+    "name": "Robert Li"
+  },
+  "license": "Apache-2.0"
+}

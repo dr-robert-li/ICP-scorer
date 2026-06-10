@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets — keys live in ~/.icp-scorer/secrets.env (chmod 600), never in the repo.
+# Defensive: never commit a stray secrets file or run state if copied in.
+secrets.env
+*.secrets
+.icp-scorer/
+.env
+
+# Per-run output bundles (generated; live under ~/.icp-scorer/runs or a user dir)
+runs/
+*.run/
+
+# Build artifact
+*.plugin
+dist/
